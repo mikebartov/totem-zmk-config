@@ -234,10 +234,16 @@
             layers = <0>;
         };
 
-        cmb_focus-terminal {
+        cmb_focus-terminal-en {
             bindings = <&kp LC(GRAVE)>;
             key-positions = <5 15>;
-            layers = <0 1>;
+            layers = <0>;
+        };
+
+        cmb_focus-terminal-ru {
+            bindings = <&en LC(GRAVE)>;
+            key-positions = <5 15>;
+            layers = <1>;
         };
     };
 
