@@ -7,10 +7,12 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      # main as of 2026-06-29; the revision the last green dongle build used
+      revision: 484a0547078228f6957ed164523823e39fbedec4
       import: app/west.yml
     - name: prospector-zmk-module
       remote: carrefinho
-      revision: feat/new-status-screens
+      # tip of feat/new-status-screens as of 2026-02-17
+      revision: ed98221f3b52b7066dbb10ba3af8a29150b93a5a
   self:
     path: config
