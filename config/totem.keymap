@@ -353,19 +353,19 @@
 
         en {
             bindings = <
-               &mt LG(Q) Q  &mt LG(W) W   &kp E                     &mt LG(R) R    &kp T          &kp Y         &kp U          &kp I        &kp O         &kp P
-               &hml LGUI A  &hml LCTRL S  &hml LALT D               &hml LSHIFT F  &lt 8 G        &lt 8 H       &hmr RSHIFT J  &hmr RALT K  &hmr RCTRL L  &hmr RGUI SEMI
-&mt LSHFT TAB  &lt 4 Z      &mt LG(X) X   &mt LG(C) C               &mt LG(V) V    &kp B          &mt LG(N) N   &kp M          &none        &none         &none           &comma_space_en
-                                          &lt 12 LS(LA(LC(LG(V))))  &lt 11 ENTER   &lt 2 SPACE    &lt 10 MINUS  &lt 6 ESC      &mo 12
+               &mt LG(Q) Q  &mt LG(W) W   &kp E                       &mt LG(R) R    &kp T          &kp Y         &kp U          &kp I        &kp O         &kp P
+               &hml LGUI A  &hml LCTRL S  &hml LALT D                 &hml LSHIFT F  &lt 8 G        &lt 8 H       &hmr RSHIFT J  &hmr RALT K  &hmr RCTRL L  &hmr RGUI SEMI
+&mt LSHFT TAB  &lt 4 Z      &mt LG(X) X   &mt LG(C) C                 &mt LG(V) V    &kp B          &mt LG(N) N   &kp M          &none        &none         &none           &comma_space_en
+                                          &lt (12) LS(LA(LC(LG(V))))  &lt 11 ENTER   &lt 2 SPACE    &lt 10 MINUS  &lt 6 ESC      &mo 12
             >;
         };
 
         ru {
             bindings = <
-               &mt LG(Q) RU_CYRILLIC_SHORT_I  &mt LG(W) RU_CYRILLIC_TSE    &kp RU_CYRILLIC_U         &mt LG(R) RU_CYRILLIC_KA   &mt RU_CYRILLIC_IO RU_CYRILLIC_IE    &kp RU_CYRILLIC_EN        &kp RU_CYRILLIC_GHE                              &kp RU_CYRILLIC_SHA       &kp RU_CYRILLIC_ZE         &kp RU_CYRILLIC_HA
-               &hml LGUI RU_CYRILLIC_EF       &hml LCTRL RU_CYRILLIC_YERU  &hml LALT RU_CYRILLIC_VE  &hml LSHIFT RU_CYRILLIC_A  &lt 9 RU_CYRILLIC_PE                 &lt 9 RU_CYRILLIC_ER      &hmr RSHIFT RU_CYRILLIC_O                        &hmr RALT RU_CYRILLIC_EL  &hmr RCTRL RU_CYRILLIC_DE  &hmr RGUI RU_CYRILLIC_ZHE
-&mt LSHFT TAB  &lt 5 RU_CYRILLIC_YA           &mt LG(X) RU_CYRILLIC_CHE    &mt LG(C) RU_CYRILLIC_ES  &mt LG(V) RU_CYRILLIC_EM   &kp RU_CYRILLIC_I                    &mt LG(N) RU_CYRILLIC_TE  &mt RU_CYRILLIC_HARD_SIGN RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE        &kp RU_CYRILLIC_YU         &kp RU_CYRILLIC_E          &comma_space_ru
-                                                                           &lt 12 LS(LA(LC(LG(V))))  &lt 11 ENTER               &lt 3 SPACE                          &lt 10 MINUS              &lt 7 ESC                                        &mo 12
+               &mt LG(Q) RU_CYRILLIC_SHORT_I  &mt LG(W) RU_CYRILLIC_TSE    &kp RU_CYRILLIC_U           &mt LG(R) RU_CYRILLIC_KA   &mt RU_CYRILLIC_IO RU_CYRILLIC_IE    &kp RU_CYRILLIC_EN        &kp RU_CYRILLIC_GHE                              &kp RU_CYRILLIC_SHA       &kp RU_CYRILLIC_ZE         &kp RU_CYRILLIC_HA
+               &hml LGUI RU_CYRILLIC_EF       &hml LCTRL RU_CYRILLIC_YERU  &hml LALT RU_CYRILLIC_VE    &hml LSHIFT RU_CYRILLIC_A  &lt 9 RU_CYRILLIC_PE                 &lt 9 RU_CYRILLIC_ER      &hmr RSHIFT RU_CYRILLIC_O                        &hmr RALT RU_CYRILLIC_EL  &hmr RCTRL RU_CYRILLIC_DE  &hmr RGUI RU_CYRILLIC_ZHE
+&mt LSHFT TAB  &lt 5 RU_CYRILLIC_YA           &mt LG(X) RU_CYRILLIC_CHE    &mt LG(C) RU_CYRILLIC_ES    &mt LG(V) RU_CYRILLIC_EM   &kp RU_CYRILLIC_I                    &mt LG(N) RU_CYRILLIC_TE  &mt RU_CYRILLIC_HARD_SIGN RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE        &kp RU_CYRILLIC_YU         &kp RU_CYRILLIC_E          &comma_space_ru
+                                                                           &lt (12) LS(LA(LC(LG(V))))  &lt 11 ENTER               &lt 3 SPACE                          &lt 10 MINUS              &lt 7 ESC                                        &mo 12
             >;
         };
 
@@ -389,19 +389,19 @@
 
         navnum_en {
             bindings = <
-        &trans  &trans                &kp LG(LBKT)     &kp LG(RBKT)   &trans    &kp MINUS     &kp N7   &kp N8     &kp N9  &kp COLON
-        &trans  &kp LA(LG(C))         &kp LS(LC(TAB))  &kp LC(TAB)    &trans    &kp PLUS      &kp N4   &kp N5     &kp N6  &kp N0
-&trans  &trans  &kp LS(LA(LG(RBKT)))  &kp LC(LG(W))    &kp LC(LG(E))  &trans    &kp ASTRK     &kp N1   &kp N2     &kp N3  &kp FSLH   &comma_space_en
-                                      &trans           &trans         &kp N0    &lt 10 COMMA  &kp DOT  &kp PRCNT
+        &trans  &trans     &kp LG(LBKT)      &kp LG(RBKT)               &trans    &kp MINUS     &kp N7   &kp N8     &kp N9  &kp COLON
+        &trans  &kp LG(S)  &kp LS(LG(LBKT))  &kp LS(LG(RIGHT_BRACKET))  &trans    &kp PLUS      &kp N4   &kp N5     &kp N6  &kp N0
+&trans  &trans  &trans     &kp LC(LG(W))     &kp LC(LG(E))              &trans    &kp ASTRK     &kp N1   &kp N2     &kp N3  &kp FSLH   &comma_space_en
+                           &trans            &trans                     &kp N0    &lt 10 COMMA  &kp DOT  &kp PRCNT
             >;
         };
 
         navnum_ru {
             bindings = <
-        &trans  &trans                &kp LG(LBKT)     &kp LG(RBKT)   &trans    &kp RU_MINUS     &kp N7      &kp N8        &kp N9  &kp RU_COLON
-        &trans  &kp LA(LG(C))         &kp LS(LC(TAB))  &kp LC(TAB)    &trans    &kp PLUS         &kp N4      &kp N5        &kp N6  &kp N0
-&trans  &trans  &kp LS(LA(LG(RBKT)))  &kp LC(LG(W))    &kp LC(LG(E))  &trans    &kp RU_ASTRK     &kp N1      &kp N2        &kp N3  &kp RU_FSLH   &comma_space_ru
-                                      &trans           &trans         &kp N0    &lt 10 RU_COMMA  &kp RU_DOT  &kp RU_PRCNT
+        &trans  &trans     &kp LG(LBKT)              &kp LG(RBKT)               &trans    &kp RU_MINUS     &kp N7      &kp N8        &kp N9  &kp RU_COLON
+        &trans  &kp LG(S)  &kp LS(LG(LEFT_BRACKET))  &kp LS(LG(RIGHT_BRACKET))  &trans    &kp PLUS         &kp N4      &kp N5        &kp N6  &kp N0
+&trans  &trans  &trans     &kp LC(LG(W))             &kp LC(LG(E))              &trans    &kp RU_ASTRK     &kp N1      &kp N2        &kp N3  &kp RU_FSLH   &comma_space_ru
+                           &trans                    &trans                     &kp N0    &lt 10 RU_COMMA  &kp RU_DOT  &kp RU_PRCNT
             >;
         };
 
